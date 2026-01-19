@@ -1,0 +1,12 @@
+#--------------------------------------------------#
+# The following was generated with gitignore.nvim: #
+#--------------------------------------------------#
+# Gitignore for the following technologies: Assembler
+
+*.exe
+*.o
+*.obj
+*.bc
+.DS_STORE
+a.out
+*.so
